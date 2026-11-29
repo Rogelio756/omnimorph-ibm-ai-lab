@@ -145,7 +145,7 @@ Los editables de Excalidraw están en `01_diagramas_y_assets/editables_excalidra
 | Fernando Tort Cisneros | [![LinkedIn: fertortc](https://img.shields.io/badge/LinkedIn-fertortc-0A66C2)](https://www.linkedin.com/in/fertortc/) |
 | Mariana Ramos García | [![LinkedIn: mariana-ramos-garcía](https://img.shields.io/badge/LinkedIn-mariana--ramos--garc%C3%ADa-0A66C2)](https://www.linkedin.com/in/mariana-ramos-garc%C3%ADa-006288415/) |
 | Rebeca Giselle Sánchez Sánchez | [![LinkedIn: gisellers](https://img.shields.io/badge/LinkedIn-gisellers-0A66C2)](https://www.linkedin.com/in/gisellers/) |
-| Caroline Pamela Lopez Ortega | — |
+| Caroline Pamela Lopez Ortega | [![LinkedIn: caroline-pamela-lopez-ortega](https://img.shields.io/badge/LinkedIn-caroline--pamela--lopez--ortega-0A66C2)](https://www.linkedin.com/in/caroline-pamela-lopez-ortega-8b6179332/) |
 
 ## Más información
 
