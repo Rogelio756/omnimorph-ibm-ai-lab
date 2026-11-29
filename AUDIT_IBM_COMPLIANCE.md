@@ -19,7 +19,7 @@
 | **Despliegue local** | **PASS.** `dashboard/serve.py` en `localhost:8600`. La app no depende de la nube. |
 | **Rúbrica proyectada** | **15 / 20**, con base solo en lo que hay en el repositorio. |
 
-**Veredicto:** **PASS.** El repositorio cumple las reglas del programa y se puede revisar tal como está en `main`. Los ajustes 1 a 4 de la sección 5 ya están hechos. Cuando el video esté listo, solo falta enlazarlo.
+**Veredicto:** **PASS.** El repositorio cumple las reglas del programa y se puede revisar tal como está en `main`. Los ajustes 1 a 4 de la sección 5 ya están hechos y el video está enlazado. La entrega se envió el 28/11 y el formulario la marca como «Received».
 
 ---
 
@@ -29,7 +29,7 @@
 
 | # | Entregable | Estado | Evidencia | Qué falta |
 |---|---|---|---|---|
-| 1 | **Video de demostración (3 min)** | **No evaluado** | El equipo lo está terminando. Apoyos en el repositorio: el guion en `docs/video_demo/pitch_unificado.md` y la animación hecha con datos (`scripts/animacion_recreacion.py`) | Cuando esté listo, enlazarlo en `README.md` y `DOC_PROBLEMA_SOLUCION.md` |
+| 1 | **Video de demostración (3 min)** | **Enviado, no evaluado** | El equipo lo terminó y se envió el 28/11: [Google Drive](https://drive.google.com/file/d/1pGUj13kD0mXMI641224ladD3QDO2gKnk/view?usp=sharing). El enlace abre sin iniciar sesión. Esta auditoría no revisó su contenido | Enlazado en `README.md`, `DOC_PROBLEMA_SOLUCION.md` y `ENTREGA_LAB.md` |
 | 2 | **Documentación del problema y la solución** | **Cumple** | `DOC_PROBLEMA_SOLUCION.md`: problema centrado en el usuario y su tensión (necesita entender rápido, pero desconfía de cifras que no puede comprobar), usuario objetivo, solución en 4 pasos, funcionalidades, límites, cómo probarlo y enlace al prototipo (rama `main`) | Agregar el enlace al video cuando exista |
 | 3 | **Declaración técnica** | **Cumple** | `DOC_TECNOLOGIA.md`: IBM Bob como componente central, Granite en watsonx.ai, arquitectura del pipeline, monitor M3, calidad y seguridad. Dice que **no** se usan frameworks de agentes y que Orchestrate y watsonx.governance no están en el flujo | Resuelto el 28/11: el documento describe la arquitectura como pipeline con dos puntos de Granite, no como agentes, y el costo del chat ya va en tokens y USD |
 | 4 | **Carpeta `bob_sessions/`** | **Cumple, con una nota** | 57 archivos `.md`: 44 reportes de sesión y 11 exportaciones oficiales de Bob, más los índices. `README.md` con índice de sesiones y una tabla tarea / exportación / captura / Bobcoins. En `capturas/` hay 6 imágenes: historial, detalle de 3 tareas (Task Id, tokens, costo) y la cuenta de Bobcoins (156 de 180) | Solo las tareas desde el 22/11 tienen captura de consumo; las anteriores no se pueden recuperar. El README ya lo explica |

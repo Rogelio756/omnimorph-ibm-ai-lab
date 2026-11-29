@@ -1,7 +1,8 @@
 # Omnimorph — Problema y solución
 
-**IBM SkillsBuild AI Experiential Learning Lab · Entregable 2**
-**Fecha:** 2026-11-26 · **Prototipo:** <https://github.com/Rogelio756/omnimorph-ibm-ai-lab> (rama `main`; se ejecuta en local, ver «Cómo probarlo»)
+**IBM SkillsBuild AI Experiential Learning Lab · Entregable 2**  
+**Fecha:** 2026-11-26 · **Prototipo:** <https://github.com/Rogelio756/omnimorph-ibm-ai-lab> (rama `main`; se ejecuta en local, ver «Cómo probarlo»)  
+**Video de demostración:** <https://drive.google.com/file/d/1pGUj13kD0mXMI641224ladD3QDO2gKnk/view?usp=sharing>
 
 ---
 
