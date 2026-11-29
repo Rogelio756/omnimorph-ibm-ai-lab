@@ -687,21 +687,28 @@ def paso_7() -> None:
     except RuntimeError as e:
         caso("7.2 Las 7 páginas responden 200", False, str(e))
 
-    # 7.3: serve.py y mateo_data.json sin cambios respecto al paso 1
+    # 7.3: los dos JSON de la web se leen y traen sus secciones.
+    # Antes comparaba serve.py y mateo_data.json contra la etiqueta
+    # step-01-exportar-datos; esos archivos cambiaron a propósito después
+    # (chat, modo prueba, nuevo partido), así que esa comparación ya no aplica.
     ok = True
     nota = ""
+    requeridas = {
+        "mateo_data.json": ("meta", "windows", "players", "frames"),
+        "transmision.json": ("partido", "narracion", "jugadores", "cuadros", "cancha"),
+    }
     try:
-        r = subprocess.run(
-            ["git", "diff", "--quiet", "step-01-exportar-datos", "--",
-             "dashboard/serve.py", "dashboard/data/mateo_data.json"],
-            cwd=str(ROOT), capture_output=True, timeout=15,
-        )
-        ok = r.returncode == 0
-        if not ok:
-            nota = "serve.py o mateo_data.json cambiaron respecto a step-01"
+        for nombre, claves in requeridas.items():
+            with open(ROOT / "dashboard" / "data" / nombre, encoding="utf-8") as f:
+                datos = json.load(f)
+            faltan = [c for c in claves if not datos.get(c)]
+            if faltan:
+                ok = False
+                nota = f"{nombre}: faltan o están vacías {faltan}"
+                break
     except Exception as e:
         ok, nota = False, str(e)
-    caso("7.3 serve.py y mateo_data.json sin cambios desde paso 1", ok, nota)
+    caso("7.3 mateo_data.json y transmision.json válidos y completos", ok, nota)
 
     # 7.4: probar_modo_prueba.py pasa sus 15 casos
     ok = True

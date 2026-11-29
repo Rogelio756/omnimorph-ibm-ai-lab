@@ -67,3 +67,11 @@ Se enlazó desde el `README.md` principal y desde `bob_sessions/README.md`.
 - El video de 3 minutos.
 - Confirmar con el lab el formato y la fecha.
 - `DOC_PROBLEMA_SOLUCION.md` y `DOC_TECNOLOGIA.md` ya apuntan a `main`.
+
+### Auditoría de entrega (28/11)
+- Nuevo informe `AUDIT_IBM_COMPLIANCE.md`, de solo lectura y sin contar el video, que lo termina el equipo. Veredicto: PASS; rúbrica proyectada 15/20.
+- Ajustes que pidió el informe, ya hechos:
+  - `DOC_TECNOLOGIA.md` describe la arquitectura como un pipeline determinista con dos puntos donde entra Granite (narrador y chat), no como agentes.
+  - El costo del chat va en tokens y USD (de 0.0001 a 0.001 USD por pregunta que llega a Granite), ya no en RU.
+  - `.env.example` usa `GITHUB_BRANCH=main`.
+  - La prueba 7.3 de Transmisión ahora revisa que `mateo_data.json` y `transmision.json` estén completos. Transmisión pasa 33/33 y el chat 62/62.

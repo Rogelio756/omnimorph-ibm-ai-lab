@@ -45,7 +45,7 @@ Durante las semanas en que Bob no estuvo disponible (error 525) o sin saldo, el 
 | **Biblioteca** | `ibm-watsonx-ai` 1.8.1 (`ModelInference`) |
 | **Credenciales** | Solo en `.env` (`IBM_CLOUD_API_KEY`, `WATSONX_URL`, `WATSONX_SPACE_ID` o `WATSONX_PROJECT_ID`). `.env` está en `.gitignore`; no hay llaves en el código |
 | **Uso 1: narrador** | `implementacion/cloud_agent/agent_narrator.py` recibe las métricas de un tramo y redacta una frase de 18 palabras o menos. Si M3 la rechaza, reintenta hasta 2 veces; si sigue fallando, usa una plantilla verificada. Cada intento queda auditado |
-| **Uso 2: chat** | `implementacion/cloud_agent/chat_agent.py` responde preguntas sobre el partido. Goles, eventos, rankings y comparaciones se responden por regla, con los datos y sin LLM. Lo demás va a Granite, con verificación de cifras. Costo medido: de 0.32 a 0.37 RU por pregunta; las respuestas registradas tardaron de 0.6 a 3.9 s |
+| **Uso 2: chat** | `implementacion/cloud_agent/chat_agent.py` responde preguntas sobre el partido. Goles, eventos, rankings y comparaciones se responden por regla, con los datos y sin LLM. Lo demás va a Granite, con verificación de cifras. Costo medido en las últimas 20 preguntas que fueron a Granite: entre unos 1,600 y 16,600 tokens (mediana de unos 5,400), es decir, de 0.0001 a 0.001 USD por pregunta con el precio público de IBM. Las preguntas que se responden por regla no gastan tokens. Las respuestas registradas tardaron de 0.6 a 3.9 s |
 
 ### Gobernanza de la narración (monitor M3)
 
@@ -91,6 +91,12 @@ ETAPA 5  Orquestador (run_pipeline.py): corre todo y resume los 9 monitores
 | Web | HTML, CSS y JavaScript sin framework; servidor en Python (`dashboard/serve.py`) con el chat |
 | Credenciales | `python-dotenv` y `.env` |
 | Pruebas | `scripts/probar_*.py`: chat (62 casos), métricas, crónica, radar y Transmisión |
+
+**Tipo de arquitectura.** Omnimorph no es un sistema de agentes autónomos. Es un pipeline determinista de cinco etapas con dos puntos donde interviene IBM Granite:
+- **Narrador:** escribe una frase por tramo a partir de las métricas. El monitor M3 la acepta o la rechaza, Granite reintenta, y si sigue fallando se usa una plantilla.
+- **Chat:** primero intenta responder por regla, con los datos del partido y sin modelo. Solo las preguntas tácticas abiertas van a Granite, y su respuesta se revisa contra las cifras antes de mostrarse.
+
+En los dos casos, el código decide cuándo llamar al modelo y qué hacer con su respuesta; Granite no elige herramientas ni pasos.
 
 **No se usan** LangChain, CrewAI ni otros frameworks de agentes: el narrador y el chat llaman a watsonx.ai directamente, y las reglas y verificaciones están en Python.
 
