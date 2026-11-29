@@ -49,6 +49,18 @@ La sesión 07 se trabajó con los tres y dejó la base para alternar entre ellos
 - **The Architect** (`tools/the-architect/`): la misma herramienta de planos disponible para Bob, Claude y Gemini.
 - **Planos en [`blueprints/`](../blueprints/):** el encargo queda escrito, así que cualquier asistente puede implementarlo o revisarlo.
 
+## Skills usadas
+
+Las skills son instrucciones empaquetadas que un asistente carga para una tarea concreta. Estas son las que se usaron en el proyecto:
+
+| Skill | Para qué | Quién la usó | Dónde está |
+|---|---|---|---|
+| **The Architect** | Diseñar planos de construcción con criterios de aceptación y documentar el código existente antes de cambiarlo (modo *brownfield*) | IBM Bob (plano *brownfield* del 10/11), Claude y Gemini | `tools/the-architect/`; comandos para Bob en `.bob/skills/architect*` y para Claude en `.claude/commands/` |
+| **omnimorph-auditor** | Auditar el proyecto: sacar los requerimientos con su fuente, compararlos con el estado real del repo y proponer un plan de mejora | Se creó el 9/11 a partir de la auditoría de la sesión 20 (IBM Bob, modo Plan). Claude la usó en la auditoría de la sesión 38 y en la de entrega (`AUDIT_IBM_COMPLIANCE.md`) | `.bob/skills/`, `.claude/skills/` y `.agents/skills/omnimorph-auditor/` |
+| **developing-with-streamlit** | Construir el primer tablero en Streamlit (`implementacion/dashboard/`), antes de pasar a la web actual | Claude, en las primeras sesiones (4/11) | Viene incluida en el paquete `streamlit`; no se copia al repositorio |
+
+**Motor `omnimorph-engine`.** En el plan del 2/11 el motor matemático se llamaba «skill `omnimorph-engine`» porque iba a publicarse como herramienta de watsonx Orchestrate. No es una skill de asistente: es el código de `implementacion/cloud_tool/omnimorph_engine.py`. Su especificación original está en `02_documentacion_omnimorph/SPEC_MOTOR_OMNIMORPH.md` y su fundamento, en [`REFERENCIAS.md`](../REFERENCIAS.md).
+
 ## Límites y reglas que se respetaron
 
 - **Datos del proyecto.** Ningún asistente recibió llaves ni contraseñas. Las corridas con credenciales de watsonx las ejecutó la persona responsable, no el asistente.

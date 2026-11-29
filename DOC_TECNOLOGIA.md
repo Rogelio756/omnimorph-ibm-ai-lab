@@ -56,7 +56,7 @@ Durante las semanas en que Bob no estuvo disponible (error 525) o sin saldo, el 
 - Comprueba que el equipo al que la frase da más territorio coincida con los datos.
 - Registra si se usó Granite o la plantilla, y avisa cuando una corrida con credenciales tuvo que usar plantillas.
 
-En la última corrida, 2 de 8 frases son de Granite y 6 de la plantilla. Cuatro frases de Granite pasaban el monitor pero contradecían el video; se detectaron en la revisión humana y se reemplazaron, con el cambio anotado en la auditoría. Las reglas de M3 se están endureciendo para detectar esos casos de forma automática.
+En la última corrida (26/11), con las reglas de M3 ya endurecidas, 5 de 8 frases son de Granite (tramos W0, W2, W5, W6 y W7) y 3 de la plantilla (W1, W3 y W4, después de 3 intentos rechazados cada uno). En la revisión humana se corrigió la redacción de 3 frases de Granite que M3 había aceptado: dos presentaban el porcentaje de jugadores en campo rival como si fuera porcentaje del territorio, y una tenía un error de redacción. Cada corrección quedó anotada en la auditoría (`revision_humana`).
 
 **Nota:** M3 es una auditoría propia, pensada para conectarse a watsonx.governance. Hoy no usa ese servicio.
 
