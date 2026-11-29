@@ -34,3 +34,36 @@ Se creó `docs/uso_de_asistentes_ia.md` con:
 El documento deja claro que la app solo usa IBM Granite. Se revisó que el código de producción no importa ninguna API de terceros.
 
 Se enlazó desde el `README.md` principal y desde `bob_sessions/README.md`.
+
+## Revisión para la entrega y paso a `main` (28/11)
+
+### Revisión
+- Reglas: no hay archivos prohibidos, llaves, correos ni imports de modelos de terceros en Git.
+- Entregables:
+  - 2 y 3 en la raíz;
+  - 4 en `bob_sessions/`: 11 exportaciones y 6 capturas.
+- Pruebas:
+  - crónica 9/9, chat 62/62, métricas 8/8 y radar 10/10;
+  - Transmisión 32/33. La 7.3 es una comprobación vieja de que dos archivos no hubieran cambiado.
+
+### Correcciones
+- El resumen ejecutivo ya no dice «0,60 RU»: ahora usa tokens y USD.
+- El chat dice «Dato del partido» en vez de «✓ Dato verificado».
+- Se quitó del README que el proyecto «se está corrigiendo».
+- Commit `2fa0e92`.
+
+### Paso a `main`
+- `main` (2 commits del 2/11) y `feat-costa-rica` no compartían historia. Se unieron con `--allow-unrelated-histories` en el commit `eb9f6eb`.
+- En los 9 archivos repetidos se conservó la versión de la rama.
+- De `main` se incorporaron 16 archivos:
+  - diagramas;
+  - la especificación del motor y el reporte de GPU, con aviso de que son históricos;
+  - el índice inicial, también con aviso de histórico;
+  - el prompt maestro de Bob;
+  - `.bobignore`.
+- Se subieron la rama y `main`; los dos quedaron en `eb9f6eb`. Se comprobó en GitHub que `main` muestra los archivos actuales.
+
+### Pendiente
+- El video de 3 minutos.
+- Confirmar con el lab el formato y la fecha.
+- `DOC_PROBLEMA_SOLUCION.md` y `DOC_TECNOLOGIA.md` ya apuntan a `main`.

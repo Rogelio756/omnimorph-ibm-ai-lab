@@ -1,7 +1,7 @@
 # Omnimorph — Problema y solución
 
 **IBM SkillsBuild AI Experiential Learning Lab · Entregable 2**
-**Fecha:** 2026-11-26 · **Prototipo:** <https://github.com/Rogelio756/omnimorph-ibm-ai-lab> (rama `feat-costa-rica`; se ejecuta en local, ver «Cómo probarlo»)
+**Fecha:** 2026-11-26 · **Prototipo:** <https://github.com/Rogelio756/omnimorph-ibm-ai-lab> (rama `main`; se ejecuta en local, ver «Cómo probarlo»)
 
 ---
 
@@ -62,7 +62,7 @@ Omnimorph es honesto sobre sus límites, y eso es parte de la solución:
 
 ## 6. Cómo probarlo
 
-Prototipo: <https://github.com/Rogelio756/omnimorph-ibm-ai-lab> (rama `feat-costa-rica`). Requiere Python 3.12 y Windows PowerShell:
+Prototipo: <https://github.com/Rogelio756/omnimorph-ibm-ai-lab> (rama `main`). Requiere Python 3.12 y Windows PowerShell:
 
 ```powershell
 py -3.12 -m venv .venv

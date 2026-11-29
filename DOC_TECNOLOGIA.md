@@ -1,7 +1,7 @@
 # Omnimorph — Tecnología utilizada
 
 **IBM SkillsBuild AI Experiential Learning Lab · Entregable 3**
-**Fecha:** 2026-11-26 · **Repositorio:** <https://github.com/Rogelio756/omnimorph-ibm-ai-lab> (rama `feat-costa-rica`)
+**Fecha:** 2026-11-26 · **Repositorio:** <https://github.com/Rogelio756/omnimorph-ibm-ai-lab> (rama `main`)
 
 ---
 
