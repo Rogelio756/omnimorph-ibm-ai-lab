@@ -10,6 +10,17 @@ Esa es la meta del proyecto; `docs/meta_y_funciones.md` explica cómo se llegó 
 
 La demo analiza un clip de TV ya grabado, de 36 segundos, de **Costa Rica 4–0 San Cristóbal y Nieves** (eliminatorias de Concacaf al Mundial 2026). La visión por computadora ubica a los jugadores y al balón, un motor resume lo que pasa en tramos de 4.5 segundos e IBM Granite (`ibm/granite-4-h-small`, en watsonx.ai) redacta la crónica y responde en el chat.
 
+## Entrega al lab
+
+| Documento | Qué contiene |
+|---|---|
+| [`ENTREGA_LAB.md`](ENTREGA_LAB.md) | Los textos enviados en el formulario: problema y solución, y tecnología (IBM Bob y watsonx Orchestrate) |
+| [`DOC_PROBLEMA_SOLUCION.md`](DOC_PROBLEMA_SOLUCION.md) | Problema, usuario objetivo, solución, funciones, límites y cómo probarlo |
+| [`DOC_TECNOLOGIA.md`](DOC_TECNOLOGIA.md) | IBM Bob, watsonx.ai y Granite, arquitectura, monitores y seguridad |
+| [`AUDIT_IBM_COMPLIANCE.md`](AUDIT_IBM_COMPLIANCE.md) | Revisión de cumplimiento antes de entregar: entregables, credenciales, modelos, datos y puntuación proyectada |
+| [`bob_sessions/`](bob_sessions/) | Bitácora de cada sesión de desarrollo, con las exportaciones oficiales de IBM Bob |
+| Video de demostración | Pendiente: el equipo lo está terminando |
+
 ## Cómo se ve
 
 Capturas del tablero corriendo en local, el 28/11/2026. Las imágenes del partido vienen de la transmisión de TV y se muestran con fines académicos; los videos no están en el repositorio.
