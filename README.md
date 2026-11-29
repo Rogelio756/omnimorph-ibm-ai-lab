@@ -141,10 +141,10 @@ Los editables de Excalidraw están en `01_diagramas_y_assets/editables_excalidra
 
 | Integrante | LinkedIn |
 |---|---|
-| Rogelio Leonardo Mendez Macias | [rogelio-leonardo-mendez-macias](https://www.linkedin.com/in/rogelio-leonardo-mendez-macias/) |
-| Fernando Tort Cisneros | [fertortc](https://www.linkedin.com/in/fertortc/) |
-| Mariana Ramos García | [mariana-ramos-garcía](https://www.linkedin.com/in/mariana-ramos-garc%C3%ADa-006288415/) |
-| Rebeca Giselle Sánchez Sánchez | [gisellers](https://www.linkedin.com/in/gisellers/) |
+| Rogelio Leonardo Mendez Macias | [![LinkedIn: rogelio-leonardo-mendez-macias](https://img.shields.io/badge/LinkedIn-rogelio--leonardo--mendez--macias-0A66C2)](https://www.linkedin.com/in/rogelio-leonardo-mendez-macias/) |
+| Fernando Tort Cisneros | [![LinkedIn: fertortc](https://img.shields.io/badge/LinkedIn-fertortc-0A66C2)](https://www.linkedin.com/in/fertortc/) |
+| Mariana Ramos García | [![LinkedIn: mariana-ramos-garcía](https://img.shields.io/badge/LinkedIn-mariana--ramos--garc%C3%ADa-0A66C2)](https://www.linkedin.com/in/mariana-ramos-garc%C3%ADa-006288415/) |
+| Rebeca Giselle Sánchez Sánchez | [![LinkedIn: gisellers](https://img.shields.io/badge/LinkedIn-gisellers-0A66C2)](https://www.linkedin.com/in/gisellers/) |
 | Caroline Pamela Lopez Ortega | — |
 
 ## Más información
