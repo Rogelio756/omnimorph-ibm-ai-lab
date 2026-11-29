@@ -137,6 +137,31 @@ Los videos no están en Git, por regla del proyecto (`AGENTS.md` §3). Sin ellos
 
 Los editables de Excalidraw están en `01_diagramas_y_assets/editables_excalidraw/`. Los documentos de esa etapa están en `02_documentacion_omnimorph/`: el diseño de la solución, el reporte para el equipo de matemáticas, la especificación del motor y el reporte de GPU.
 
+## Repositorios y fuentes
+
+### Repositorios de datos del equipo
+
+Fernando Tort preparó los datos de cada partido en repositorios propios. De ahí salen la ficha, las estadísticas, los goles y los eventos que usan la página Partido y el chat.
+
+| Repositorio | Contenido |
+|---|---|
+| [FerTC8/omnimorph-costa-rica-skn-2024](https://github.com/FerTC8/omnimorph-costa-rica-skn-2024) | Costa Rica 4–0 San Cristóbal y Nieves (2024): ficha, alineaciones, estadísticas, goles, eventos y análisis táctico, con sus fuentes |
+| [FerTC8/omnimorph-brasil-alemania-2014](https://github.com/FerTC8/omnimorph-brasil-alemania-2014) | Brasil 1–7 Alemania (2014): datos del primer partido del proyecto, que se conserva como referencia |
+
+### Video y modelos
+
+| Fuente | Para qué se usó |
+|---|---|
+| [Hugging Face · QimingLi/video_human_select_Soccer](https://huggingface.co/datasets/QimingLi/video_human_select_Soccer/tree/main/Soccer) | Los clips de transmisión de los dos partidos (prefijos `HP3zxNuoWXE` para Costa Rica y `L6sbfskaTDQ` para Brasil–Alemania) |
+| [roboflow/sports](https://github.com/roboflow/sports) | Base de la percepción: detección de jugadores, balón y líneas de la cancha, seguimiento y radar (licencia MIT) |
+| [Roboflow Universe · football-players-detection](https://universe.roboflow.com/roboflow-jvuqo/football-players-detection-3zvbc) | Datos con los que se entrenó el modelo de jugadores, porteros y árbitros |
+| [Roboflow Universe · football-ball-detection](https://universe.roboflow.com/roboflow-jvuqo/football-ball-detection-rejhg) | Datos con los que se entrenó el modelo del balón |
+| [Roboflow Universe · football-field-detection](https://universe.roboflow.com/roboflow-jvuqo/football-field-detection-f07vi) | Datos con los que se entrenó el modelo de puntos de la cancha, base de la calibración |
+| [Hugging Face · google/siglip-base-patch16-224](https://huggingface.co/google/siglip-base-patch16-224) | Separación de jugadores por equipo (con UMAP y KMeans; licencia Apache-2.0) |
+| [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics) | Modelos de detección (licencia AGPL-3.0) |
+
+Las fuentes públicas de los datos del partido de Costa Rica (FIFA, Concacaf, FotMob, ESPN, Transfermarkt y prensa) están en [`FUENTES.md`](data/partidos/costa_rica_skn_eliminatorias_2026/fer_validacion/FUENTES.md).
+
 ## Equipo
 
 | Integrante | LinkedIn |
