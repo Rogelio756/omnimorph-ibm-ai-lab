@@ -16,6 +16,12 @@
 <p align="center"><b>Omnimorph convierte un clip de partido en una explicación táctica en español que un cuerpo técnico puede entender sin ayuda y comprobar en el mismo video.</b></p>
 
 <p align="center">
+  <img src="docs/capturas/06_recorrido_plataforma.gif" alt="Recorrido por la plataforma: portada, tablero MATEO con video, radar y crónica, pregunta en el chat, página Partido, vista Transmisión y página Método" width="720"/>
+  <br/>
+  <sub>Recorrido por la plataforma: el tablero real corriendo en local, al doble de velocidad.</sub>
+</p>
+
+<p align="center">
   <img src="docs/capturas/00_animacion_datos.gif" alt="Animación de la jugada hecha solo con las posiciones que calcula Omnimorph: jugadores de Costa Rica y San Cristóbal y Nieves moviéndose sobre la cancha" width="720"/>
   <br/>
   <sub>La jugada recreada solo con las posiciones que calcula Omnimorph. No es la imagen de la transmisión.</sub>
@@ -78,12 +84,6 @@ flowchart LR
 Cada etapa tiene su monitor: M1 revisa la percepción, M2.0 a M2.5 el motor, M3 la narración de Granite y M4 la sincronía de la voz y la web. No es un sistema de agentes autónomos: el código decide cuándo llamar a Granite y qué hacer con su respuesta. El detalle está en [`DOC_TECNOLOGIA.md`](DOC_TECNOLOGIA.md).
 
 ## Cómo se ve
-
-**Recorrido por la plataforma.** Grabado del tablero real corriendo en local, al doble de velocidad: Inicio, MATEO, el chat, Partido, Transmisión y Método.
-
-<p align="center">
-  <img src="docs/capturas/06_recorrido_plataforma.gif" alt="Recorrido por la plataforma: portada, tablero MATEO con video, radar y crónica, pregunta en el chat, página Partido, vista Transmisión y página Método" width="720"/>
-</p>
 
 Capturas del tablero corriendo en local, el 28/11/2026. Las imágenes del partido vienen de la transmisión de TV y se muestran con fines académicos; los videos no están en el repositorio.
 
