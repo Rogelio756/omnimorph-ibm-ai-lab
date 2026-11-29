@@ -126,6 +126,16 @@ Los videos no están en Git, por regla del proyecto (`AGENTS.md` §3). Sin ellos
 
 Los editables de Excalidraw están en `01_diagramas_y_assets/editables_excalidraw/`. Los documentos de esa etapa están en `02_documentacion_omnimorph/`: el diseño de la solución, el reporte para el equipo de matemáticas, la especificación del motor y el reporte de GPU.
 
+## Equipo
+
+| Integrante | LinkedIn |
+|---|---|
+| Rogelio Leonardo Mendez Macias | [rogelio-leonardo-mendez-macias](https://www.linkedin.com/in/rogelio-leonardo-mendez-macias/) |
+| Fernando Tort Cisneros | [fertortc](https://www.linkedin.com/in/fertortc/) |
+| Mariana Ramos García | [mariana-ramos-garcía](https://www.linkedin.com/in/mariana-ramos-garc%C3%ADa-006288415/) |
+| Rebeca Giselle Sánchez Sánchez | [gisellers](https://www.linkedin.com/in/gisellers/) |
+| Caroline Pamela Lopez Ortega | — |
+
 ## Más información
 
 - `AGENTS.md`: reglas del proyecto.
