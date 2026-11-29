@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="01_diagramas_y_assets/logos/omnimorph_logo_nombre_light.svg" alt="Logo de Omnimorph" width="420"/>
+  <img src="01_diagramas_y_assets/logos/omnimorph_logo_nombre_light.jpg" alt="Logo de Omnimorph: cubo de colores con el nombre OMNIMORPH" width="320"/>
 </p>
 
 # Omnimorph · MATEO

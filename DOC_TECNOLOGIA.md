@@ -35,7 +35,7 @@ Omnimorph es un pipeline de cinco etapas que va del video al texto: visión por 
 
 ### Otros asistentes
 
-Durante las semanas en que Bob no estuvo disponible (error 525) o sin saldo, el desarrollo continuó con Claude Code (diseño, revisión y correcciones) y Gemini (implementación). Las reglas del proyecto (`AGENTS.md`) son las mismas para los tres, y todos registran su trabajo en la misma bitácora `bob_sessions/`. Estos asistentes se usaron solo para desarrollar: **el producto usa exclusivamente modelos IBM Granite.**
+Durante las semanas en que Bob no estuvo disponible (error 525) o sin saldo, el desarrollo continuó con Claude Code (diseño, revisión y correcciones) y Gemini (implementación). Las reglas del proyecto (`AGENTS.md`) son las mismas para los tres, y todos registran su trabajo en la misma bitácora `bob_sessions/`. Estos asistentes se usaron solo para desarrollar: **el producto usa exclusivamente modelos IBM Granite.** El reparto de tareas entre los tres (quién hizo cada plano, quién implementó y quién revisó) está en [`docs/uso_de_asistentes_ia.md`](docs/uso_de_asistentes_ia.md).
 
 ## 3. IBM watsonx.ai e IBM Granite
 
