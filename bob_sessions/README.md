@@ -10,6 +10,8 @@ Requerimiento del IBM SkillsBuild AI Experiential Learning Lab:
 
 ---
 
+Además de Bob, algunas sesiones se trabajaron con Claude Code o Gemini; cada fila lo indica. El reparto se explica en [`docs/uso_de_asistentes_ia.md`](../docs/uso_de_asistentes_ia.md).
+
 ## Sesiones documentadas
 
 | Archivo | Fecha | Descripcion |

@@ -1,5 +1,7 @@
 # Guion de la reunión con IBM (Fernando Maciel) — 2026-11-23
 
+> **Histórico.** Este guion quedó reemplazado por `guion_reunion_ibm_2026-11-27.md`. Sus cifras de costo (0,60 RU) ya no son válidas: el costo actual está en la página Método.
+
 ## Antes de empezar
 - Abrir la demo por el enlace del túnel de Cloudflare (lo da el equipo el mismo día; cambia cada vez que se levanta).
 - **Plan B si el enlace falla:** compartir pantalla con `http://localhost:8600/pages/transmision.html` en la PC del equipo.

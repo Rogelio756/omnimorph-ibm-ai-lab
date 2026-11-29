@@ -13,7 +13,7 @@
 
 **4. De dónde salen los datos —** `dashboard/data/metodo.json` reúne los resultados de la corrida y sus monitores. El análisis parte del video; los datos del partido se apoyan en fuentes públicas y validación humana (dashboard/components/metodo.js, dashboard/data/metodo.json).
 
-**5. Tecnología IBM —** IBM Granite en watsonx.ai redacta narraciones; M3 revisa modelo autorizado, formato, extensión y coherencia con los datos. M1 cubre percepción, M2 el procesamiento táctico y M4 la sincronización. La corrida costó 0,60 RU (dashboard/components/metodo.js, dashboard/data/metodo.json, AGENTS.md).
+**5. Tecnología IBM —** IBM Granite en watsonx.ai redacta narraciones; M3 revisa modelo autorizado, formato, extensión y coherencia con los datos. M1 cubre percepción, M2 el procesamiento táctico y M4 la sincronización. La corrida usó unos 14 mil tokens de Granite, contando los reintentos: unos 0.0013 USD con el precio público de IBM (dashboard/components/metodo.js, dashboard/data/metodo.json, AGENTS.md).
 
 **6. Límites honestos —** La corrida pasó los 9 monitores, pero eso no demuestra una precisión global. Solo 10 de 46 jugadores tienen nombre identificado y 5 están validados (dashboard/data/metodo.json). Las velocidades están ocultas porque la calibración de cámara las infla; además, la narración interpreta cifras y requiere criterio de analista (dashboard/components/metodo.js).
 

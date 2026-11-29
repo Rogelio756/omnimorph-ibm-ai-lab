@@ -143,7 +143,7 @@
     var claseSello = esAnalista ? 'msg__badge msg__badge--neutral'
       : (esRegla ? 'msg__badge msg__badge--ok' : 'msg__badge msg__badge--warn');
     var textoSello = esAnalista ? 'Lectura del analista'
-      : (esRegla ? '✓ Dato verificado' : 'Lectura de IA · contrástala');
+      : (esRegla ? 'Dato del partido' : 'Lectura de IA · contrástala');
     var textoTraza = esRegla
       ? 'Respuesta directa desde los datos, sin LLM'
       : r.modelo + ' · ' + Math.round(r.latency_ms) + ' ms · tokens ' + r.tokens_in + '/' + r.tokens_out + ' · ' +

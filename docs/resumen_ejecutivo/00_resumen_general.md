@@ -13,7 +13,7 @@ Omnimorph convierte video de fútbol en una experiencia para seguir el partido, 
 
 ## Valor para IBM y potenciales clientes
 
-El concepto muestra cómo una señal de fútbol puede enriquecerse con contexto táctico y narración. IBM Granite (`ibm/granite-4-h-small`, en watsonx.ai) genera las narraciones; la página Transmisión reutiliza esos textos y no hace nuevas llamadas al modelo (dashboard/pages/metodo.html, blueprints/transmision-blueprint.md). Los 9 monitores de calidad hacen visibles los controles del proceso; la última corrida pasó los 9 y costó 0,60 RU de watsonx (dashboard/data/metodo.json).
+El concepto muestra cómo una señal de fútbol puede enriquecerse con contexto táctico y narración. IBM Granite (`ibm/granite-4-h-small`, en watsonx.ai) genera las narraciones; la página Transmisión reutiliza esos textos y no hace nuevas llamadas al modelo (dashboard/pages/metodo.html, blueprints/transmision-blueprint.md). Las 9 comprobaciones automáticas hacen visibles los controles del proceso; la última corrida pasó las 9 y usó unos 14 mil tokens de Granite, unos 0.0013 USD con el precio público de IBM (dashboard/data/metodo.json).
 
 La demostración usa un clip ya grabado de 36 s: no es una transmisión en vivo. La identificación de jugadores y la calibración de cámara siguen siendo límites relevantes; por eso no se presentan velocidades en km/h en Transmisión (dashboard/components/metodo.js, blueprints/transmision-blueprint.md).
 

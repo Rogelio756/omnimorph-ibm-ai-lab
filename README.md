@@ -2,7 +2,7 @@
 
 > Omnimorph convierte un clip de partido en una explicación táctica en español que un cuerpo técnico puede entender sin ayuda y comprobar en el mismo video.
 
-Esa es la meta del proyecto; `docs/meta_y_funciones.md` explica qué parte se cumple hoy y qué se está corrigiendo.
+Esa es la meta del proyecto; `docs/meta_y_funciones.md` explica cómo se llegó a la versión actual y qué falta para el futbol amateur.
 
 La demo analiza un clip de TV ya grabado, de 36 segundos, de **Costa Rica 4–0 San Cristóbal y Nieves** (eliminatorias de Concacaf al Mundial 2026). La visión por computadora ubica a los jugadores y al balón, un motor resume lo que pasa en tramos de 4.5 segundos e IBM Granite (`ibm/granite-4-h-small`, en watsonx.ai) redacta la crónica y responde en el chat.
 
@@ -40,7 +40,7 @@ Para usar el chat con Granite, edita `.env` antes de arrancar: `IBM_CLOUD_API_KE
 - **Motor:** unión de rastros con el algoritmo húngaro y trayectorias Savitzky-Golay.
 - **Lenguaje:** solo IBM Granite en watsonx.ai. **Voz:** síntesis local.
 - **Web:** HTML, CSS y JavaScript con un servidor en Python.
-- **Desarrollo:** IBM Bob, Claude Code y Gemini.
+- **Desarrollo:** IBM Bob como entorno central, con Claude Code y Gemini como apoyo. Ver [cómo se usaron](docs/uso_de_asistentes_ia.md).
 
 ## Límites
 
