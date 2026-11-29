@@ -18,6 +18,7 @@ La demo analiza un clip de TV ya grabado, de 36 segundos, de **Costa Rica 4–0 
 | [`DOC_PROBLEMA_SOLUCION.md`](DOC_PROBLEMA_SOLUCION.md) | Problema, usuario objetivo, solución, funciones, límites y cómo probarlo |
 | [`DOC_TECNOLOGIA.md`](DOC_TECNOLOGIA.md) | IBM Bob, watsonx.ai y Granite, arquitectura, monitores y seguridad |
 | [`AUDIT_IBM_COMPLIANCE.md`](AUDIT_IBM_COMPLIANCE.md) | Revisión de cumplimiento antes de entregar: entregables, credenciales, modelos, datos y puntuación proyectada |
+| [`docs/uso_de_asistentes_ia.md`](docs/uso_de_asistentes_ia.md) | Cómo se repartió el trabajo entre IBM Bob, Claude y Gemini, y las [skills usadas](docs/uso_de_asistentes_ia.md#skills-usadas) |
 | [`REFERENCIAS.md`](REFERENCIAS.md) | Referencias científicas: los métodos que implementa el motor y los trabajos relacionados |
 | [`bob_sessions/`](bob_sessions/) | Bitácora de cada sesión de desarrollo, con las exportaciones oficiales de IBM Bob |
 | Video de demostración | Pendiente: el equipo lo está terminando |
@@ -80,7 +81,7 @@ Para usar el chat con Granite, edita `.env` antes de arrancar: `IBM_CLOUD_API_KE
 - **Motor:** unión de rastros con el algoritmo húngaro y trayectorias Savitzky-Golay.
 - **Lenguaje:** solo IBM Granite en watsonx.ai. **Voz:** síntesis local.
 - **Web:** HTML, CSS y JavaScript con un servidor en Python.
-- **Desarrollo:** IBM Bob como entorno central, con Claude Code y Gemini como apoyo. Ver [cómo se usaron](docs/uso_de_asistentes_ia.md).
+- **Desarrollo:** IBM Bob como entorno central, con Claude Code y Gemini como apoyo. Ver [cómo se usaron](docs/uso_de_asistentes_ia.md) y las [skills usadas](docs/uso_de_asistentes_ia.md#skills-usadas): The Architect, omnimorph-auditor, Nike Design System (referencia visual) y developing-with-streamlit.
 
 ## Límites
 
