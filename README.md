@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="01_diagramas_y_assets/logos/omnimorph_logo_nombre_light.svg" alt="Logo de Omnimorph" width="420"/>
+</p>
+
 # Omnimorph · MATEO
 
 > Omnimorph convierte un clip de partido en una explicación táctica en español que un cuerpo técnico puede entender sin ayuda y comprobar en el mismo video.
@@ -82,6 +86,21 @@ Los videos no están en Git, por regla del proyecto (`AGENTS.md` §3). Sin ellos
 
 > [!WARNING]
 > Sin `--use-real`, el pipeline **sobrescribe `data/raw/`** con datos sintéticos.
+
+## Diseño original (2/11)
+
+> [!NOTE]
+> Estos diagramas son el plan inicial del 2 de noviembre, no la arquitectura actual. Preveían watsonx Orchestrate y watsonx.governance en la nube, `granite-3-8b-instruct`, tramos de 4.0 s y métricas como velocidad y posesión. Lo que se construyó corre en local, usa `ibm/granite-4-h-small`, tramos de 4.5 s y no mide velocidad ni posesión. La arquitectura vigente está en [`DOC_TECNOLOGIA.md`](DOC_TECNOLOGIA.md).
+
+**Arquitectura planeada: percepción local, IBM Cloud y web local**
+
+![Arquitectura planeada de Omnimorph](01_diagramas_y_assets/imagenes_listas/omnimorph_flujo.png)
+
+**Flujo de operación y desarrollo con IBM Bob planeado**
+
+![Flujo de operación planeado de Omnimorph](01_diagramas_y_assets/imagenes_listas/omnimorph_flujo_operacion.png)
+
+Los editables de Excalidraw están en `01_diagramas_y_assets/editables_excalidraw/`. Los documentos de esa etapa están en `02_documentacion_omnimorph/`: el diseño de la solución, el reporte para el equipo de matemáticas, la especificación del motor y el reporte de GPU.
 
 ## Más información
 
