@@ -18,6 +18,7 @@ La demo analiza un clip de TV ya grabado, de 36 segundos, de **Costa Rica 4–0 
 | [`DOC_PROBLEMA_SOLUCION.md`](DOC_PROBLEMA_SOLUCION.md) | Problema, usuario objetivo, solución, funciones, límites y cómo probarlo |
 | [`DOC_TECNOLOGIA.md`](DOC_TECNOLOGIA.md) | IBM Bob, watsonx.ai y Granite, arquitectura, monitores y seguridad |
 | [`AUDIT_IBM_COMPLIANCE.md`](AUDIT_IBM_COMPLIANCE.md) | Revisión de cumplimiento antes de entregar: entregables, credenciales, modelos, datos y puntuación proyectada |
+| [`REFERENCIAS.md`](REFERENCIAS.md) | Referencias científicas: los métodos que implementa el motor y los trabajos relacionados |
 | [`bob_sessions/`](bob_sessions/) | Bitácora de cada sesión de desarrollo, con las exportaciones oficiales de IBM Bob |
 | Video de demostración | Pendiente: el equipo lo está terminando |
 
@@ -174,6 +175,7 @@ Las fuentes públicas de los datos del partido de Costa Rica (FIFA, Concacaf, Fo
 
 ## Más información
 
+- [`REFERENCIAS.md`](REFERENCIAS.md): referencias científicas del motor y de la percepción, y trabajos relacionados.
 - `AGENTS.md`: reglas del proyecto.
 - `docs/meta_y_funciones.md`: meta, funciones y correcciones.
 - `docs/resumen_ejecutivo/`: un resumen por página.
