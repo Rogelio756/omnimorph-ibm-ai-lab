@@ -4,7 +4,7 @@ Estos son los textos que el equipo envía en el formulario de la competencia (*e
 
 | Campo del formulario | Respuesta |
 |---|---|
-| Video demonstration URL | *Pendiente: el equipo lo está terminando* |
+| Video demonstration URL | <https://drive.google.com/file/d/1pGUj13kD0mXMI641224ladD3QDO2gKnk/view?usp=sharing> |
 | Written problem and solution statement | [Sección 1](#1-problema-y-solución) |
 | Written statement on technology | [Sección 2](#2-tecnología-ibm-bob-y-watsonx-orchestrate) |
 | Code repository | <https://github.com/Rogelio756/omnimorph-ibm-ai-lab> (rama `main`) |

@@ -21,7 +21,7 @@ La demo analiza un clip de TV ya grabado, de 36 segundos, de **Costa Rica 4–0 
 | [`docs/uso_de_asistentes_ia.md`](docs/uso_de_asistentes_ia.md) | Cómo se repartió el trabajo entre IBM Bob, Claude y Gemini, y las [skills usadas](docs/uso_de_asistentes_ia.md#skills-usadas) |
 | [`REFERENCIAS.md`](REFERENCIAS.md) | Referencias científicas: los métodos que implementa el motor y los trabajos relacionados |
 | [`bob_sessions/`](bob_sessions/) | Bitácora de cada sesión de desarrollo, con las exportaciones oficiales de IBM Bob |
-| Video de demostración | Pendiente: el equipo lo está terminando |
+| [Video de demostración](https://drive.google.com/file/d/1pGUj13kD0mXMI641224ladD3QDO2gKnk/view?usp=sharing) | El video de demostración del equipo, en Google Drive |
 
 ## Cómo se ve
 
