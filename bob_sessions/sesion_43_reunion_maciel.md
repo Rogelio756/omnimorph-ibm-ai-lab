@@ -99,7 +99,16 @@ Todo se subió a `feat-costa-rica` y a `main`, con un commit aprobado por el usu
 - El formulario de la competencia marca la entrega como «Received» (1 de 100 envíos permitidos).
 - El video quedó enlazado en `README.md`, `ENTREGA_LAB.md`, `DOC_PROBLEMA_SOLUCION.md` y `AUDIT_IBM_COMPLIANCE.md`.
 
+### Portada final del README (29/11)
+El periodo de cambios siguió abierto hasta el 29/11 a las 15:00. Commit `0403ea0`, en `feat-costa-rica` y `main`:
+- **Animación arriba:** `docs/capturas/00_animacion_datos.gif` (7 s, 720 px), sacada de `outputs/animacion/recreacion_tv.mp4`. Es la jugada recreada solo con posiciones de Omnimorph, no la imagen de la transmisión.
+- **Insignias:** IBM Granite, watsonx.ai, IBM Bob, Python 3.12, 9/9 monitores PASS y 62/62 pruebas del chat.
+- **Cifras clave:** 36 s en 8 tramos, error mediano del radar de 2.4 m (p90 3.2 m, de `dashboard/data/metodo.json`), 9 de 9 monitores y 0.0013 USD por corrida.
+- **Diagrama Mermaid «Cómo funciona»:** la arquitectura actual, con el monitor M3, la plantilla de respaldo y la ruta del chat (regla primero, Granite después). Se comprobó que GitHub lo dibuja.
+- **Índice** y secciones técnicas en bloques plegables; los diagramas del plan del 2/11 también quedaron plegados.
+
 ### Pendiente
+- Agregar en GitHub (About) los temas y el enlace del video como sitio web; lo hace el usuario.
 - Avisar al equipo en Slack. El mensaje quedó redactado; lo envía el usuario.
 - Opcional: reenviar los textos en inglés o una versión con Orchestrate importado, si el lab lo pide.
 
