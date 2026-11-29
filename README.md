@@ -10,6 +10,30 @@ Esa es la meta del proyecto; `docs/meta_y_funciones.md` explica cómo se llegó 
 
 La demo analiza un clip de TV ya grabado, de 36 segundos, de **Costa Rica 4–0 San Cristóbal y Nieves** (eliminatorias de Concacaf al Mundial 2026). La visión por computadora ubica a los jugadores y al balón, un motor resume lo que pasa en tramos de 4.5 segundos e IBM Granite (`ibm/granite-4-h-small`, en watsonx.ai) redacta la crónica y responde en el chat.
 
+## Cómo se ve
+
+Capturas del tablero corriendo en local, el 28/11/2026. Las imágenes del partido vienen de la transmisión de TV y se muestran con fines académicos; los videos no están en el repositorio.
+
+**Inicio.** La portada presenta el producto y lleva a MATEO o a la vista de transmisión.
+
+![Página Inicio](docs/capturas/01_inicio.jpg)
+
+**MATEO.** El tablero principal. Todo sigue un mismo reloj: el video con las marcas de cada jugador, el radar con sus posiciones en la cancha, las métricas del tramo (distancia a su portería, jugadores en campo rival, largo y ancho del bloque), la crónica de IBM Granite y los jugadores que más tiempo aparecen. La línea de arriba divide el clip en 8 tramos de 4.5 s.
+
+![Página MATEO](docs/capturas/02_mateo.jpg)
+
+**Partido.** La ficha del partido con datos de fuentes públicas: marcador, estadio, árbitros, el fichero de jugadores, la comparativa por tiempo, los 4 goles y los 30 eventos.
+
+![Página Partido](docs/capturas/03_partido.jpg)
+
+**Transmisión.** El partido como en la tele, con la voz de MATEO. Un radar pequeño sobre el video, la frase del tramo abajo y, a los lados, cómo está parado cada equipo en ese momento y sus datos del partido completo.
+
+![Página Transmisión](docs/capturas/04_transmision.jpg)
+
+**Método.** Cómo se obtiene cada dato: la ficha técnica del MVP, el flujo de video a tablero, los 9 monitores de la última corrida y lo que el sistema no mide.
+
+![Página Método](docs/capturas/05_metodo.jpg)
+
 ## Arrancar el tablero
 
 Requiere Python 3.12. Los comandos son para PowerShell, desde la raíz del repositorio.

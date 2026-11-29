@@ -43,7 +43,8 @@
       "status": "OK"
     },
     {
-      "id": "ibm-watsonx-orchestrate",
+      "id": "plan-watsonx-orchestrate",
+      "_nota": "Fuera de la franja de IBM: la herramienta quedó preparada para Orchestrate, pero hoy no forma parte del flujo. Las franjas solo muestran ids que empiezan con 'ibm'.",
       "file": "web/watsonx-orchestrate.png",
       "alt": "IBM watsonx Orchestrate",
       "height": 18,
