@@ -79,6 +79,12 @@ Cada etapa tiene su monitor: M1 revisa la percepción, M2.0 a M2.5 el motor, M3 
 
 ## Cómo se ve
 
+**Recorrido por la plataforma.** Grabado del tablero real corriendo en local, al doble de velocidad: Inicio, MATEO, el chat, Partido, Transmisión y Método.
+
+<p align="center">
+  <img src="docs/capturas/06_recorrido_plataforma.gif" alt="Recorrido por la plataforma: portada, tablero MATEO con video, radar y crónica, pregunta en el chat, página Partido, vista Transmisión y página Método" width="720"/>
+</p>
+
 Capturas del tablero corriendo en local, el 28/11/2026. Las imágenes del partido vienen de la transmisión de TV y se muestran con fines académicos; los videos no están en el repositorio.
 
 **Inicio.** La portada presenta el producto y lleva a MATEO o a la vista de transmisión.
